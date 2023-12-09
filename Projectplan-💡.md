@@ -29,6 +29,10 @@ Voor deze sprint moeten er nieuwe ontwerpen (figma) gemaakt worden.
 **Grootste doel van bouwen, voor deze sprint en de volgende sprint. Is om alle pagina’s responsief, toegankelijk en performance te maken.**
 
 
+Pagina’s die gebouwd moeten worden:
+
+
+
 ## 0.4. Integreren
 
 ## 0.5. Testen
