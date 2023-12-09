@@ -31,7 +31,12 @@ Voor deze sprint moeten er nieuwe ontwerpen (figma) gemaakt worden.
 
 pagina's die gebouwd moeten worden:
 
-
+* Kennisclips
+* Minicursus
+* Artikelen homepagina
+* Artikelen detailpagina
+* Homepagina
+* tekenruimte
 
 ## 0.4. Integreren
 
