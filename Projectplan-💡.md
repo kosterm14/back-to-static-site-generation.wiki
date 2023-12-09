@@ -56,8 +56,8 @@ pagina's die gebouwd moeten worden:
 ## Afspraken 🫱🏽‍🫲🏼
 
 ### Stand-ups
-Elke maandag en woensdag stand-ups
-De drie vragen die we stellen (reflecteren) tijdens de stand-ups:
+* Elke maandag en woensdag stand-ups
+* De drie vragen die we stellen (reflecteren) tijdens de stand-ups:
 1. Hoe gaat het?
 2. Wat wil je deze week bereiken (aan werken)?
 3. waar loop je tegen aan?
