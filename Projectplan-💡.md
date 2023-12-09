@@ -35,6 +35,9 @@ pagina's die gebouwd moeten worden:
 
 ## 0.4. Integreren
 
+* Vercel 
+* Github actions
+
 ## 0.5. Testen
 
 ## Afspraken 🫱🏽‍🫲🏼
