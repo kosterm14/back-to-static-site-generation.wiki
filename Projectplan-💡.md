@@ -55,6 +55,8 @@ pagina's die gebouwd moeten worden:
 
 ## Afspraken 🫱🏽‍🫲🏼
 
+* Meerdere keren merchen (pull requests) en niet pas op het einde. 
+
 ### Stand-ups
 * Elke maandag en woensdag stand-ups
 * De drie vragen die we stellen (reflecteren) tijdens de stand-ups:
