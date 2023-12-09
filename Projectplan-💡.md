@@ -17,6 +17,13 @@ We hebben gezamenlijk eerst een projectplan gemaakt (opgesteld). In dit projectp
 
 ## 0.2. Ontwerpen
 
+Voor deze sprint moeten er nieuwe ontwerpen (figma) gemaakt worden.
+
+* Kennisclips pagina (wordt gemaakt door de man van de opdrachtgever)
+* Artikelen detailpagina 
+* Tekenruimte
+* Schetsen (Site generation onderzoek)
+
 ## 0.3. Bouwen
 
 ## 0.4. Integreren
