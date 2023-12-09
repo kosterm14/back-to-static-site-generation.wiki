@@ -7,6 +7,14 @@ We hebben gezamenlijk eerst een projectplan gemaakt (opgesteld). In dit projectp
 
 ## 0.1. Analyseren 
 
+* Team canvas - bijwerken
+* Project board (poker planning, moscow, to do list, beschrijving en labels)
+* Stand - ups (logboek)
+* Leertaak doornemen
+* DOD doornemen
+
+* Site generation onderzoek
+
 ## 0.2. Ontwerpen
 
 ## 0.3. Bouwen
