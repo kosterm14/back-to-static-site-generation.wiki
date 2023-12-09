@@ -55,3 +55,5 @@ pagina's die gebouwd moeten worden:
 
 ## Afspraken 🫱🏽‍🫲🏼
 
+* Elke maandag en woensdag stand-ups
+
