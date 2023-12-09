@@ -40,5 +40,13 @@ pagina's die gebouwd moeten worden:
 
 ## 0.5. Testen
 
+* Lighthouse
+* PageSpeed Insight
+* Tab test
+* Screenreader
+* Extension
+* User test
+
+
 ## Afspraken 🫱🏽‍🫲🏼
 
