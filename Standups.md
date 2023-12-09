@@ -13,3 +13,9 @@ We hebben een standup gehad vandaag. We besproken hier hoe we gaan werken, met b
 * Danique: Header fixen, footer fixen, tekenmethodes (hulp), tekenruimte ontwerpen en bouwen (hulp?).
 * Marco: Homepage responsive mobile, detailpagina tekenmethodes opnieuw stylen.
 
+`11-12-2023`
+
+### Marwa:
+1. Hoe gaat het?
+2. Wat wil je deze week bereiken (aan werken)? 
+3. Waar loop je tegen aan?
