@@ -15,22 +15,22 @@ We hebben een standup gehad vandaag. We besproken hier hoe we gaan werken, met b
 
 `11-12-2023`
 
-### Marwa:
+**Marwa:**
 1. Hoe gaat het?
 2. Wat wil je deze week bereiken (aan werken)? 
 3. Waar loop je tegen aan?
 
-### Danique:
+**Danique:**
 1. Hoe gaat het?
 2. Wat wil je deze week bereiken (aan werken)? 
 3. Waar loop je tegen aan?
 
-### Marco:
+**Marco:**
 1. Hoe gaat het?
 2. Wat wil je deze week bereiken (aan werken)? 
 3. Waar loop je tegen aan?
 
-### Nazneen:
+**Nazneen:**
 1. Hoe gaat het?
 2. Wat wil je deze week bereiken (aan werken)? 
 3. Waar loop je tegen aan?
