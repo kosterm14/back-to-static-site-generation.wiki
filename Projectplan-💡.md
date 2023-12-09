@@ -1,4 +1,6 @@
-We hebben gezamenlijk eerst een projectplan gemaakt (opgesteld). In dit projectplan hebben we besproken wat we allemaal moeten doen voor deze sprint (17). We hebben de dev-cycle gebruikt om te brainstormen wat we allemaal moeten doen. 
+### Projectplan 👥
+
+We hebben gezamenlijk eerst een projectplan gemaakt (opgesteld). In dit projectplan hebben we besproken wat we allemaal moeten doen voor deze sprint (17). Maar ook de afgesproken afspraken. We hebben de dev-cycle gebruikt om te brainstormen wat we allemaal moeten doen. 
 
 **_Credits: naar team platform grote thema's,  het is hun idee het maken van een projectplan._**
 
@@ -13,5 +15,5 @@ We hebben gezamenlijk eerst een projectplan gemaakt (opgesteld). In dit projectp
 
 ## 0.5. Testen
 
-
+## Afspraken 
 
