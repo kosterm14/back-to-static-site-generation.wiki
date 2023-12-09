@@ -55,9 +55,9 @@ pagina's die gebouwd moeten worden:
 
 ## Afspraken 🫱🏽‍🫲🏼
 
-* Meerdere keren merchen (pull requests) en niet pas op het einde. 
 * Communicatiekanalen: WhatsApp en Teams.
 * Elkaar code checken en aangeven wat beter kan.
+* Meerdere keren merchen (pull requests) en niet pas op het einde. 
 
 ### Stand-ups
 * Elke maandag en woensdag stand-ups.
