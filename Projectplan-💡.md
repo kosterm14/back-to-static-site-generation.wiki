@@ -15,5 +15,5 @@ We hebben gezamenlijk eerst een projectplan gemaakt (opgesteld). In dit projectp
 
 ## 0.5. Testen
 
-## Afspraken 
+## Afspraken 🫱🏽‍🫲🏼
 
