@@ -15,21 +15,48 @@ We hebben een standup gehad vandaag. We besproken hier hoe we gaan werken, met b
 
 `11-12-2023`
 
-**Marwa:**
-1. Hoe gaat het?
-2. Wat wil je deze week bereiken (aan werken)? 
+Vandaag hebben we met het team gekeken naar het projectboard. Hier hebben we samen besproken welke dingen we konden slepen naar done. Zie hier:
 
+<img src='https://github.com/kosterm14/back-to-static-site-generation/assets/112856683/f4e2046d-fd64-4417-904f-cd9742ff96ff' width=50%>
+
+
+Verder hebben we besproken wat we gaan doen.
+
+**Marwa:**
+
+_1. Hoe gaat het?_
+
+Vandaag is goed gegaan. We hebben ons doel van het onderzoeken van de site generation behaald. We hebben aan het projectboard gezeten als team.
+
+_2. Wat wil je deze week bereiken (aan werken)?_
+
+Ik wil mijn creative coding opdracht maken. Verder wil ik ook vier checkpoints gaan doen. Ik wil ook beginnen met het bouwen van de nieuwe ontwerpen van de kennisclips en minicursus in Hygraph zetten (Progressive enhanced)
 
 **Danique:**
-1. Hoe gaat het?
-2. Wat wil je deze week bereiken (aan werken)? 
+
+_1. Hoe gaat het?_
+
+Het gaat redelijk goed. Vandaag heb ik gewerkt aan het responsive maken van de header. Ik heb eindelijk de oplossing gevonden voor een bepaalde image. Verder moet ik wel nog veel doen aan het menu op mobile en tablet scherm. 
+
+_2. Wat wil je deze week bereiken (aan werken)?_
+
+Ik ga morgen gelijk verder werken aan de header. Hierna wil ik door aan footer.
 
 
 **Marco:**
-1. Hoe gaat het?
-2. Wat wil je deze week bereiken (aan werken)? 
+
+_1. Hoe gaat het?_
+
+We hebben het site generation onderzoek gedaan. Hierna heb ik geprobeerd de adapter van de site te veranderen van auto naar static, zodat we onze website SSG konden generaten. Het is nog niet gelukt, maar ik weet het niet zeker.
+
+_2. Wat wil je deze week bereiken (aan werken)?_
+
+Ik wil me morgen eigenlijk meer focussen op het creative coden, omdat dat woensdag af moet zijn. Verder ga ik morgen naar de les van Sanne en gaan we daarna met het team verder werken.
 
 
 **Nazneen:**
-1. Hoe gaat het?
-2. Wat wil je deze week bereiken (aan werken)? 
+
+_1. Hoe gaat het?_
+
+
+_2. Wat wil je deze week bereiken (aan werken)?_ 
