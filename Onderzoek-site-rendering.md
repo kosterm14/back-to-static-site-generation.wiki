@@ -1,1 +1,54 @@
-.
+## SSG
+
+**Voordelen**
+* Heeft een snelle server/render tijd.(images)
+* Heeft goede SEO.
+* Goed geschikt voor statische content.
+
+**Nadelen**
+* Heeft een lange build time.
+* Is niet goed geschikt voor dynamische content.
+* Laadt wijzigingen niet snel.
+
+## ISR
+
+**Voordelen**
+* Heeft goede SEO.
+* Heeft redelijk snelle server/render tijd.(images)
+
+**Nadelen**
+* Heeft een lange build time.
+* Is niet goed geschikt voor dynamische content.
+* Laadt wijzigingen snel.
+
+## SSR
+
+**Voordelen**
+* Heeft korte build time.
+* Het heeft betere performance op slechtere devices.
+* Verbeterd toegankelijkheid.
+* Laadt sneller, omdat het pre-rendered is.
+* Geschikt voor dynamische content.
+* Is goed voor SEO.
+* Laat snel wijzigingen zien.
+
+**Nadelen**
+* Het renderen op de server kost meer resources.
+* Interacties kunnen langzamer zijn.
+* Heeft lange page server/render tijd.(images)
+
+## Conclusie
+We hebben met ons team overlegd over wat voor ons nou het beste zou zijn. We werken veel met data vanuit Hygraph, dus we willen iets wat snel kan werken met dynamische content. We twijfelen sowieso tussen SSG en SSR. Ze zijn beide prima. 
+
+**Waarom we twijfelen:**
+* SSG: Heeft hoge build time en heeft een lage page/render time, maar het is minder geschikt voor dynamische content.
+* SSR: Heeft een lage build time en heeft een hoge page/render time, maar is beter voor de dynamische content.
+* ISR: Deze is ongeveer hetzelfde als SSG, maar heeft een iets langere server/render tijd. Verder is het wel beter voor recente wijzigingen, maar dit gaat niet veel gebeuren op Visual thinking. (Dus deze sluiten we uit)
+
+**Conclusie:**
+We gaan voor SSG, want hij laadt dan snel en dynamische content doet het gewoon, maar is gewoon ietsje minder. 
+
+De FDND website werkt erg snel, werkt in Hygraph en gebruikt ook SSG. Dus hieruit concluderen wij ook deels dat het gewoon goed zal werken voor ons.
+
+
+
