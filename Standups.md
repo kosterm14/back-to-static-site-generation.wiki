@@ -61,3 +61,5 @@ _1. Hoe gaat het?_
 Het gaat prima, vandaag hebben we het project board bijgewerkt en de site-generation onderzoek gedaan samen. Ik ben druk bezig met de deeltaak, heb nog niks kunnen doen voor de leertaak (opdrachtgever).
 
 _2. Wat wil je deze week bereiken (aan werken)?_ 
+
+Ik moest ontwerpen maken voor de artikel detailpagina, deze ontwerpen zijn nu gemaakt door de man van de opdrachtgever (Charley). Ik wil deze week beginnen met het responsief maken en feedback verwerken van de blog artikelen pagina. 
