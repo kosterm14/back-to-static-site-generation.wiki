@@ -58,5 +58,6 @@ Ik wil me morgen eigenlijk meer focussen op het creative coden, omdat dat woensd
 
 _1. Hoe gaat het?_
 
+Het gaat prima, vandaag hebben we het project board bijgewerkt en de site-generation onderzoek gedaan samen. Ik ben druk bezig met de deeltaak, heb nog niks kunnen doen voor de leertaak (opdrachtgever).
 
 _2. Wat wil je deze week bereiken (aan werken)?_ 
