@@ -54,4 +54,8 @@ We gaan voor SSG, want hij laadt dan snel en dynamische content doet het gewoon,
 De FDND website werkt erg snel, werkt in Hygraph en gebruikt ook SSG. Dus hieruit concluderen wij ook deels dat het gewoon goed zal werken voor ons.
 
 
+## Schets
+
+<img width="600" alt="Scherm­afbeelding 2023-12-04 om 15 27 36" src="https://github.com/kosterm14/back-to-static-site-generation/assets/112861261/8e8d4c34-cc41-4d7b-90b6-2704a7571554">
+
 
