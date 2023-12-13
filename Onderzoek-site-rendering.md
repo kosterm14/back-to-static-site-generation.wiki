@@ -1,6 +1,7 @@
 `11-12-2023`
 
-Vandaag hebben we een 
+Vandaag hebben we de verschillen van SSG, SSR en ISR onderzocht. We schrijven de voor -en nadelen op en komen daarna tot een conclusie. Deze leggen we ook uit.
+
 ## SSG
 
 **Voordelen**
