@@ -28,7 +28,7 @@
 
 ### Tips - wat kan beter?
 
-### Marco samenvatting (Kampvuursessie 🔥)
+##  Marco samenvatting (Kampvuursessie 🔥)
 
 ### Hoe ging de samenwerking? Wat ging goed?
 ### Wat kan de volgende keer beter als team, Wat ging er minder goed?
