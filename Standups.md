@@ -84,3 +84,4 @@ Ik moest ontwerpen maken voor de artikel detailpagina, deze ontwerpen zijn nu ge
 `3. Waar loop je tegen aan?`
 
 * Responsief: Het responsief maken van de artikelen homepagina heb ik moeite mee, dit ga ik oppakken deze hele sprint.
+* Hygraph: Ik had nog niet gewerkt met Hygraph, dus ik wist niet waar ik mijn inhoud moest toevoegen in Hygraph. Ik had besloten met het team om tijdens de sprint review aan  Charley te vragen of er een extra kop (module) mocht aanmaken voor de artikelen pagina. Charley heeft toestemming gegeven. Ik ga het volgende week maandag oppakken. 
