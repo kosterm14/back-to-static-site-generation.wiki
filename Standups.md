@@ -55,6 +55,8 @@ Het gaat redelijk goed. Vandaag heb ik gewerkt aan het responsive maken van de h
 
 Ik ga morgen gelijk verder werken aan de header. Hierna wil ik door aan footer.
 
+`3. Waar loop je tegen aan?`
+
 
 #### Marco:
 
@@ -66,6 +68,8 @@ We hebben het site generation onderzoek gedaan. Hierna heb ik geprobeerd de adap
 
 Ik wil me morgen eigenlijk meer focussen op het creative coden, omdat dat woensdag af moet zijn. Verder ga ik morgen naar de les van Sanne en gaan we daarna met het team verder werken.
 
+`3. Waar loop je tegen aan?`
+
 
 #### Nazneen:
 
@@ -76,3 +80,5 @@ Het gaat prima, vandaag hebben we het project board bijgewerkt en de site-genera
 `2. Wat wil je deze week bereiken (aan werken)?`
 
 Ik moest ontwerpen maken voor de artikel detailpagina, deze ontwerpen zijn nu gemaakt door de man van de opdrachtgever (Charley). Ik wil deze week beginnen met het responsief maken en feedback verwerken van de blog artikelen pagina. 
+
+`3. Waar loop je tegen aan?`
