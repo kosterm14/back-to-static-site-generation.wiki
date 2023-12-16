@@ -101,3 +101,26 @@ Ik moest ontwerpen maken voor de artikel detailpagina, deze ontwerpen zijn nu ge
 
 `3. Waar loop je tegen aan?`
 
+#### Danique:
+
+`1. Hoe gaat het?`
+
+`2. Wat wil je deze week bereiken (aan werken)?`
+
+`3. Waar loop je tegen aan?`
+
+#### Marco:
+
+`1. Hoe gaat het?`
+
+`2. Wat wil je deze week bereiken (aan werken)?`
+
+`3. Waar loop je tegen aan?`
+
+#### Nazneen:
+
+`1. Hoe gaat het?`
+
+`2. Wat wil je deze week bereiken (aan werken)?`
+
+`3. Waar loop je tegen aan?`
