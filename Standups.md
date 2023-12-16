@@ -82,3 +82,6 @@ Het gaat prima, vandaag hebben we het project board bijgewerkt en de site-genera
 Ik moest ontwerpen maken voor de artikel detailpagina, deze ontwerpen zijn nu gemaakt door de man van de opdrachtgever (Charley). Ik wil deze week beginnen met het responsief maken en feedback verwerken van de blog artikelen pagina. 
 
 `3. Waar loop je tegen aan?`
+
+* Responsief
+Het responsief maken van de artikelen homepagina, dit ga ik oppakken deze hele sprint.
