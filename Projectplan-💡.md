@@ -2,7 +2,7 @@
 
 We hebben gezamenlijk eerst een projectplan gemaakt (opgesteld). In dit projectplan hebben we besproken wat we allemaal moeten doen voor deze sprint (17), maar ook de afgesproken afspraken. We hebben de dev-cycle gebruikt om te brainstormen wat we allemaal moeten doen. 
 
-**_Credits: naar team platform grote thema's,  het is hun idee het maken van een projectplan._**
+`Credits: naar team platform grote thema's,  het is hun idee het maken van een projectplan.`
 
 
 ## 0.1. Analyseren 
@@ -52,14 +52,17 @@ pagina's die gebouwd moeten worden:
 * Extension
 * User test
 
+***
 
-## Afspraken 🫱🏽‍🫲🏼
+
+### Afspraken 
 
 * Communicatiekanalen: WhatsApp en Teams.
 * Elkaar code checken en aangeven wat beter kan.
 * Meerdere keren merchen (pull requests) en niet pas op het einde. 
 
 ### Stand-ups
+
 * Elke maandag en woensdag stand-ups.
 * De drie vragen die we stellen (reflecteren) tijdens de stand-ups:
 1. Hoe gaat het?
