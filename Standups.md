@@ -86,3 +86,18 @@ Ik moest ontwerpen maken voor de artikel detailpagina, deze ontwerpen zijn nu ge
 * Responsief: Het responsief maken van de artikelen homepagina heb ik moeite mee, dit ga ik oppakken deze hele sprint.
 * Hygraph: Ik had nog niet gewerkt met Hygraph, dus ik wist niet waar ik mijn inhoud moest toevoegen in Hygraph. Ik had besloten met het team om tijdens de sprint review aan  Charley te vragen of er een extra kop (module) mocht aanmaken voor de artikelen pagina. Charley heeft toestemming gegeven. Ik ga het volgende week maandag oppakken. 
 * Merchen: Tijdens het merchen ging iets fout, de stijling werdt niet gepakt, dus de website zag er anders uit. Ik komende sprints meerdere keren merchenen om dit probleem te verkomen.
+
+
+***
+
+### Standup #4 
+`18-12-2023`
+
+#### Marwa:
+
+`1. Hoe gaat het?`
+
+`2. Wat wil je deze week bereiken (aan werken)?`
+
+`3. Waar loop je tegen aan?`
+
