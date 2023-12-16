@@ -41,6 +41,10 @@ Vandaag is goed gegaan. We hebben ons doel van het onderzoeken van de site gener
 
 Ik wil mijn creative coding opdracht maken. Verder wil ik ook vier checkpoints gaan doen. Ik wil ook beginnen met het bouwen van de nieuwe ontwerpen van de kennisclips en minicursus in Hygraph zetten (Progressive enhanced)
 
+`3. Waar loop je tegen aan?`
+
+De link naar de kennisclips in Hygraph werkt niet, en ik heb bijna alles geprobeerd. Maandag ga ik naar Joost of Justus om deze vraag aan hen voor te leggen, omdat Charley heeft gezegd dat zij veel ervaring hebben met Hygraph, vooral voor visual thinking.
+
 #### Danique:
 
 `1. Hoe gaat het?`
