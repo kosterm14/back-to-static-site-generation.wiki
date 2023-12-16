@@ -12,7 +12,6 @@ We hebben gezamenlijk eerst een projectplan gemaakt (opgesteld). In dit projectp
 * Stand - ups (logboek)
 * Leertaak doornemen
 * DOD doornemen
-
 * Site generation onderzoek
 
 ## 0.2. Ontwerpen
@@ -28,8 +27,7 @@ Voor deze sprint moeten er nieuwe ontwerpen (figma) gemaakt worden.
 
 **Grootste doel van bouwen, voor deze sprint en de volgende sprint. Is om alle pagina’s responsief, toegankelijk en performance te maken.**
 
-
-pagina's die gebouwd moeten worden:
+Pagina's die gebouwd moeten worden:
 
 * Kennisclips
 * Minicursus
