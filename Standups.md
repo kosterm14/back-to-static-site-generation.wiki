@@ -83,4 +83,4 @@ Ik moest ontwerpen maken voor de artikel detailpagina, deze ontwerpen zijn nu ge
 
 `3. Waar loop je tegen aan?`
 
-* Responsief: Het responsief maken van de artikelen homepagina, dit ga ik oppakken deze hele sprint.
+* Responsief: Het responsief maken van de artikelen homepagina heb ik moeite mee, dit ga ik oppakken deze hele sprint.
