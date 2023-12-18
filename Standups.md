@@ -93,6 +93,8 @@ Ik moest ontwerpen maken voor de artikel detailpagina, deze ontwerpen zijn nu ge
 ### Standup #4 
 `18-12-2023`
 
+### Onze plan van de aankomende week:
+
 #### Marwa:
 
 `1. Hoe gaat het?`
