@@ -58,7 +58,7 @@ Pagina's die gebouwd moeten worden:
 * Communicatiekanalen: WhatsApp en Teams.
 * Elkaar code checken en aangeven wat beter kan.
 * Meerdere keren merchen (pull requests) en niet pas op het einde. 
-
+* We gaan in het midden allemaal in de main werken. Iedereen werkt in zijn eigen component, dus dit moet lukken.
 ### Stand-ups
 
 * Elke maandag en woensdag stand-ups.
