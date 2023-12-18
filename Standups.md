@@ -97,30 +97,56 @@ Ik moest ontwerpen maken voor de artikel detailpagina, deze ontwerpen zijn nu ge
 
 `1. Hoe gaat het?`
 
+Goed. Ik ben een beetje gestrest dat ze website woensdag niet af is. Mijn probleem is nog niet opgelost met de hygraph link. Ik heb met Justus gesproken. Ik moet dingen gaan proberen nu en als dat niet lukt dan ga ik naar Joost.
+
 `2. Wat wil je deze week bereiken (aan werken)?`
 
+Kennisclips afmaken. Responsive hebben en progressivly enhanced. Creative coding.
+
 `3. Waar loop je tegen aan?`
+
+De hygraph link.
 
 #### Danique:
 
 `1. Hoe gaat het?`
 
+Ik heb een beetje stress. Want ik probeer veel met resonsive, maar niet alles lukt helaas. 
+
 `2. Wat wil je deze week bereiken (aan werken)?`
 
+Ik ga met Marco van taken wisselen. Ik ga aan de detailpagina van tekenmethodes zitten en heel veel aan de huisstijl zitten. Verder gaat hij alles responsive maken.
+
 `3. Waar loop je tegen aan?`
+
+Nu ik van taken heb gewisseld dan heb ik al minder stress. De taken die ik nu heb gaan me wel lukken.
 
 #### Marco:
 
 `1. Hoe gaat het?`
 
+Het gaat goed. 
+
 `2. Wat wil je deze week bereiken (aan werken)?`
 
+Ik wil aan de creative coding gaan zitten. Danique en ik wisselen van taak. Zij doet een detailpagina en ik ga verder met het responsive maken.
+
 `3. Waar loop je tegen aan?`
+
+Ik vind het een beetje druk met meerdere taken tegelijk.
 
 #### Nazneen:
 
 `1. Hoe gaat het?`
 
+Er is veel wat er moet gebeuren. Mijn energie is best wel laag. Ik heb een grote to do lijst.
+
 `2. Wat wil je deze week bereiken (aan werken)?`
 
+Ik wil me gaan focussen op de homepage van artikelen. Ik ben ook al begonnen met het coden van responsive van de site. Als dit klaar is dan ga ik aan de artikelpagina zitten. Dit moet ook in hygraph nog.
+
 `3. Waar loop je tegen aan?`
+
+Nog niks op dit moment. Misschien wordt het met hygraph moeilijk.
+
+* Conclusie: We moeten ons allemaal beter focussen op de leertaak, in plaats van de deeltaak.
