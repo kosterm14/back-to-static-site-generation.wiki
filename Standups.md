@@ -99,11 +99,11 @@ Ik moest ontwerpen maken voor de artikel detailpagina, deze ontwerpen zijn nu ge
 
 `1. Hoe gaat het?`
 
-Goed. Ik ben een beetje gestrest dat ze website woensdag niet af is. Mijn probleem is nog niet opgelost met de hygraph link. Ik heb met Justus gesproken. Ik moet dingen gaan proberen nu en als dat niet lukt dan ga ik naar Joost.
+Goed. Ik ben een beetje gestrest dat de website woensdag niet af is. Mijn probleem is nog niet opgelost met de hygraph link. Ik heb met Justus gesproken. Ik moet dingen gaan proberen nu en als dat niet lukt dan ga ik naar Joost.
 
 `2. Wat wil je deze week bereiken (aan werken)?`
 
-Kennisclips afmaken. Responsive hebben en progressivly enhanced. Creative coding.
+Kennisclips afmaken. Responsive hebben en progressivly enhanced. Creative coding #3 beginnen.
 
 `3. Waar loop je tegen aan?`
 
