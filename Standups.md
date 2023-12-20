@@ -152,3 +152,67 @@ Ik wil me gaan focussen op de homepage van artikelen. Ik ben ook al begonnen met
 Nog niks op dit moment. Misschien wordt het met hygraph moeilijk.
 
 * Conclusie: We moeten ons allemaal beter focussen op de leertaak, in plaats van de deeltaak.
+
+
+***
+### Standup #5 
+`20-12-2023`
+
+### Onze plan van de aankomende week:
+
+#### Marwa:
+
+`1. Hoe gaat het?`
+
+Goed. Ik ben bezig met visual thinking. Meer dan creative coding.
+
+`2. Wat wil je deze week bereiken (aan werken)?`
+
+Vandaag moet ik ook aan creative coding werken. Dat probleem met die link heb ik aan Joost gevraagd. Hij stuurde me iets en dat ga ik proberen. Nu moet ik daarmee verder gaan. Ik heb svg's nodig van de pijltjes. Als de video erin zit moet ik die nog responsive maken.
+
+`3. Waar loop je tegen aan?`
+
+De link is gelukt, nu loop ik nergens tegenaan.
+
+#### Danique:
+
+`1. Hoe gaat het?`
+
+Ik heb een beetje stress. De creative coding schuif ik nog door naar morgen, dus nu probeer ik me op de leertaak te focussen.
+
+`2. Wat wil je deze week bereiken (aan werken)?`
+
+Ik ben nu bezig met de tekenruimte. Verder is de css van de detailpagina van tekenmethodes gelukt. Deze pagina wil ik nog wat mooier maken.
+
+`3. Waar loop je tegen aan?`
+
+Ik voel nu een beetje tijdnood.
+
+#### Marco:
+
+`1. Hoe gaat het?`
+
+Geweldig. 
+
+`2. Wat wil je deze week bereiken (aan werken)?`
+
+Ik heb het loading screen aangepast. Ik ga nog aan het responsive werken. Als het niet af komt is het geen ramp, ik wil me ook focussen op dat het in sprint 18 echt af is.
+
+`3. Waar loop je tegen aan?`
+
+Tegen de korte tijd.
+
+#### Nazneen:
+
+`1. Hoe gaat het?`
+
+Ik heb veel stress. Alles door elkaar is rommelig.
+
+`2. Wat wil je deze week bereiken (aan werken)?`
+
+De homepage van artikelen moet ik alleen tekst en beeld nog fixen. Begin maken detailpagina artikelen. Verschillende linkjes linken aan de button.
+
+`3. Waar loop je tegen aan?`
+
+Data ophalen homepage artikelen. Linkjes button.
+
