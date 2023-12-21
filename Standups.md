@@ -216,3 +216,64 @@ De homepage van artikelen moet ik alleen tekst en beeld nog fixen. Begin maken d
 
 Data ophalen homepage artikelen. Linkjes button.
 
+
+***
+### Standup # 
+`21-12-2023`
+
+### Onze plan van de aankomende week:
+
+#### Marwa:
+
+`1. Hoe gaat het?`
+
+
+
+`2. Wat wil je deze week bereiken (aan werken)?`
+
+
+
+`3. Waar loop je tegen aan?`
+
+
+
+#### Danique:
+
+`1. Hoe gaat het?`
+
+
+
+`2. Wat wil je deze week bereiken (aan werken)?`
+
+
+
+`3. Waar loop je tegen aan?`
+
+
+
+#### Marco:
+
+`1. Hoe gaat het?`
+
+
+`2. Wat wil je deze week bereiken (aan werken)?`
+
+
+
+`3. Waar loop je tegen aan?`
+
+
+
+#### Nazneen:
+
+`1. Hoe gaat het?`
+
+
+
+`2. Wat wil je deze week bereiken (aan werken)?`
+
+
+
+`3. Waar loop je tegen aan?`
+
+
