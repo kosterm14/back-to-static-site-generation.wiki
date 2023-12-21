@@ -1,7 +1,7 @@
 ## Danique samenvatting (Kampvuursessie 🔥)
 
 ### Hoe ging de samenwerking? Wat ging goed?
-Ik vond de samenwerking prima gaan. We hebben elkaar veel gesproken en zeiden het steeds als we ergens mee zaten. 
+Ik vond de samenwerking heel goed gaan. We hebben elkaar veel gesproken en zeiden het steeds als we ergens mee zaten. We hebben veel standups gehad om over de voortgang te praten en we hebben deze leertaak echt nog goed gedaan naast de deeltaak die we moesten doen. 
 ### Wat kan de volgende keer beter als team, Wat ging er minder goed?
 We vergeten allemaal vaak om naar het prototype te kijken, misschien moeten we dat wat vaker gaan doen, want sommige vragen die we aan Charley stellen die staan gewoon in het prototype.
 ### Doelen behaald die in het team canvas staan?
