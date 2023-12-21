@@ -227,53 +227,55 @@ Data ophalen homepage artikelen. Linkjes button.
 
 `1. Hoe gaat het?`
 
-
+Het gaat heel goed. De presentatie ging goed. Ze vonden het prima en vinden dat het langzaam een mooie website wordt. Ik heb geen stress meer.
 
 `2. Wat wil je deze week bereiken (aan werken)?`
 
-
+Ik ga nu verder met mijn feedback in de vakantie. Voor morgen ga ik verder met creative coding en checkpoint schrijven.
 
 `3. Waar loop je tegen aan?`
 
+Tegen het responsive maken van de kennisclips.
 
 
 #### Danique:
 
 `1. Hoe gaat het?`
 
-
+Het gaat heel goed. Ik ben super blij met hoe de oplevering is gegaan. We hebben goede feedback gehad van Charley en haar man.
 
 `2. Wat wil je deze week bereiken (aan werken)?`
 
-
+Ik ga me nu focussen op creative coding en ik wil in de vakantie verder gaan met visual thinking.
 
 `3. Waar loop je tegen aan?`
 
-
+Momenteel niet echt tegen iets. Ik ben wel benieuwd in hoe verre ik de tekenruimte kan afmaken.
 
 #### Marco:
 
 `1. Hoe gaat het?`
 
+Geweldig. Visual thinking is nu klaar, dat is wel fijn.
 
 `2. Wat wil je deze week bereiken (aan werken)?`
 
-
+Ik ga de we love web maken en creative coding. In sprint 18 ga ik verder met visual thinking. Ik ga dan misschien we de minicursussen.
 
 `3. Waar loop je tegen aan?`
 
-
+Nu nergens tegen.
 
 #### Nazneen:
 
 `1. Hoe gaat het?`
 
-
+Veel beter dan gister. Het is een hele opluchting dat de oplevering is geweest.
 
 `2. Wat wil je deze week bereiken (aan werken)?`
 
-
+Voor nu ga ik me focussen op creative coding. Visual thinking komt daarna wel weer. 
 
 `3. Waar loop je tegen aan?`
 
-
+Het hele hygraph gedoe. De pagina's linken aan de buttons. Alle teksten moet ik samen stijlen, dus dit moet ik even uitzoeken. Verder ga ik mobile first beginnen, voor responsive.
