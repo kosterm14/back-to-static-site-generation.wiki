@@ -19,3 +19,12 @@ Doen:
 -	Kennisclips mag met filteren en onderin die categorieen
 -	Minicursussen ook leuk – gaan wij in de vakantie of volgende sprint naar kijken
 
+
+## Oplevering 
+
+`21-12-2023`
+
+Vandaag hebben we in een teams meeting de oplevering met Charley en haar man gehad. Haar man is de designer van de website, dus hij vond het leuk om mee te kijken. Ze waren erg tevreden en vonden het leuk om hun website zo te zien verbeteren. We hebben per persoon gepresenteerd wat we hebben gemaakt, door ons scherm te delen en te vertellen. Zie hier hun feedback per pagina;
+
+**Homepage (Marco)**
+* Loading
