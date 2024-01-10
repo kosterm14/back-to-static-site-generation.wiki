@@ -218,7 +218,7 @@ Data ophalen homepage artikelen. Linkjes button.
 
 
 ***
-### Standup # 
+### Standup #6
 `21-12-2023`
 
 ### Onze plan van de aankomende week:
