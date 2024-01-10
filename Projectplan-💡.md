@@ -59,6 +59,8 @@ Pagina's die gebouwd moeten worden:
 * Elkaar code checken en aangeven wat beter kan.
 * Meerdere keren merchen (pull requests) en niet pas op het einde. 
 * We gaan in het midden allemaal in de main werken. Iedereen werkt in zijn eigen component, dus dit moet lukken.
+* Een keer per week codes checken samen
+
 ### Stand-ups
 
 * Elke maandag en woensdag stand-ups.
