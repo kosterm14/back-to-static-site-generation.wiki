@@ -1,5 +1,5 @@
 ## Loading Screen
-
+We hebben als team op 13 December een extra moment met de opdrachtgever genomen om ons werk te laten zien en extra feedback te krijgen hierop. Hier liet ik zien dat ik gewerkt had aan een loading screen voor de Visual Thinking website.
 
 ## Check-up met Charley
 
