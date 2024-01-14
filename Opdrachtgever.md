@@ -23,6 +23,8 @@ Tijdens de oplevering was de opdrachtgever er samen met haar vriend. Hij gaf me 
 ## Ontwerpkeuzes
 In deze versie is er geen crazy kleurencontrast waardoor je als gebruiker niet verrast wordt als je op de home pagina komt. Je ziet wat je kan verwachten. Dit heb ik versterkt door de homepage in te laden terwijl de loading screen nog bezig is. Zo ziet de gebruiker meteen wat hij kan verwachten.
 
+Ik zal dit nieuwe ontwerp de volgende oplevering aan de opdrachtgever laten zien
+
 ## Check-up met Charley
 
 `13-12-2023`
