@@ -1,6 +1,28 @@
 ## Loading Screen
 We hebben als team op 13 December een extra moment met de opdrachtgever genomen om ons werk te laten zien en extra feedback te krijgen hierop. Hier liet ik zien dat ik gewerkt had aan een loading screen voor de Visual Thinking website.
 
+https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/5afce62a-4c80-4286-af8c-1c50567904b2
+
+## Ontwerpkeuzes
+Het idee van deze loading screen is dat er een duidelijk contrast is tegenover de rest van de website. De hele website is wit dus het blauwe van de loading screen valt je meteen op. Ook heb ik duidelijk hexagons als design gebruikt om dit consistent te maken met de homepage die je meteen na de loading screen ziet. De 6 gele hexagons in het midden zijn bedoeld om de gebruiker het logo van de website te laten zien.
+
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/cf7d95a4-8018-46be-bc37-06036286bddd" width= 50%>
+
+### Oplevering 1 - 13 December
+De opdrachtgever was erg enthousiast over de loading screen. Ze vond het idee van het contrast erg goed. Ze gaf me als feedback dat ze het leuk zou vinden als de gele hexagons in het midden van beneden naar boven 1 voor 1 zouden vullen. Dit zou voor de gebruiker een soort feed forward zijn, een progress bar zodat je ziet hoe lang het nog gaat duren.
+
+Ik heb deze feedback voor haar toegepast. Ook heb ik het blur effect weggehaald omdat dit niet meer nodig was met de toevoeging van een soort progress bar. (De blur was bedoeld als progress bar in de eerste versie)
+
+![Video zonder titel ‐ Gemaakt met Clipchamp (3)](https://github.com/kosterm14/back-to-static-site-generation/assets/61830362/b7b270e3-83c8-49bf-af95-51dcc57db2ec)
+
+### Oplevering 2 - 21 December
+Tijdens de oplevering was de opdrachtgever er samen met haar vriend. Hij gaf me de feedback dat hij het vet vond maar doordat het hele scherm tijdens de loading screen blauw is je iets soortgelijks verwacht op de home page. De verwachting van wat erna komt is niet zoals de rest van de website. Ik was het met hem eens en heb de loading screen weer aangepast.
+
+![Video zonder titel ‐ Gemaakt met Clipchamp (4)](https://github.com/kosterm14/back-to-static-site-generation/assets/61830362/80fa8e64-96c3-4089-87b0-274476508c79)
+
+## Ontwerpkeuzes
+In deze versie is er geen crazy kleurencontrast waardoor je als gebruiker niet verrast wordt als je op de home pagina komt. Je ziet wat je kan verwachten. Dit heb ik versterkt door de homepage in te laden terwijl de loading screen nog bezig is. Zo ziet de gebruiker meteen wat hij kan verwachten.
+
 ## Check-up met Charley
 
 `13-12-2023`
