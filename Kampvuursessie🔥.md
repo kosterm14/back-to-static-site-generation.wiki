@@ -40,9 +40,23 @@ Zeker! We hebben veel vaker standups gehad dan in de vorige sprint. Ook vond ik 
 ##  Marco samenvatting (Kampvuursessie 🔥)
 
 ### Hoe ging de samenwerking? Wat ging goed?
+De samenwerking ging over het algemeen goed naar mijn mening. We hebben de frequentie van stand-ups erg verbeterd vergeleken met vorige sprint en hierdoor weet je veel meer waar de rest van het team mee bezig is en waar ze tegen aan lopen.
+
 ### Wat kan de volgende keer beter als team, Wat ging er minder goed?
+We hebben een prototype van de website meegeleverd gekregen maar we vergeten allemaal vaak om naar het prototype te kijken. Misschien moeten we dat wat vaker gaan doen, want sommige vragen die we aan de opdrachtgever stellen worden hier gewoon beantwoord.
+
+Ook moeten we ervoor zorgen dat we in een volgend project beter plannen. Ik had het gevoel dat we te veel taken in de laatste week moesten doen.
+
 ### Doelen behaald die in het team canvas staan?
+> Een product leveren dat voldoet aan de wensen van de opdrachtgever. Een hoog genoeg niveau bereiken van Hygraph en de homepage en over ons pagina responsive maken.
+
+Mijn doelen heb ik naar mijn mening gehaald. De opdrachtgever was tijdens mijn deel van de oplevering erg blij met wat ik gemaakt had. 
+
+Ook snap ik het ophalen gedeelte van Hygraph helemaal. Ik heb, omdat alle Visual Thinking data al in de database stond, niet data toe hoeven voegen dus ik zou niet weten hoe dat zou moeten.
+
+De homepage en over ons pagina heb ik responsive gemaakt voor zowel mobiel formaat als tablet.
 
 ### Tops - complimenten🫂!
-
-### Tips - wat kan beter?
+Danique - Heel fijn om samen mee te werken, dat helpt goed voor teamsfeer.
+Marwa - Goede communicatie, je was altijd duidelijk tijdens stand-ups zodat we goed wisten waar je mee bezig was en tegen aan liep.
+Nazneen - Harde werker, je gaf in je teamcanvas aan dat je uitstelgedrag als zwakke punt had maar daar zie ik echt niks van terug hoor.
