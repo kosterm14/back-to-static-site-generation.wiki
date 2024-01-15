@@ -30,12 +30,28 @@ Zeker! We hebben veel vaker standups gehad dan in de vorige sprint. Ook vond ik 
 ## Marwa samenvatting (Kampvuursessie 🔥)
 
 ### Hoe ging de samenwerking? Wat ging goed?
+
+Onze samenwerking wordt steeds beter. In de vorige sprint liep niet alles soepel door problemen met het projectboard, maar we hebben het meteen aangepakt en opgelost in de volgende sprint. Tijdens onze stand-up meetings bespraken we dit en onze communicatie en teamwork waren top!
+
 ### Wat kan de volgende keer beter als team, Wat ging er minder goed?
+
+Momenteel werken we allemaal op onze eigen pagina's, waardoor de website niet echt als één geheel overkomt, zoals onze opdrachtgever graag wil. In de komende sprint zullen we daarom meerdere taken krijgen die gericht zijn op het optimaliseren van de volledige website.
+
 ### Doelen behaald die in het team canvas staan?
+
+Het valt onze opdrachtgever steeds meer op dat de website nu als een geheel oogt. De initiële feedback was positief, en nu ontvangen we ook specifieke feedback per pagina. Dus ja we hebben onze doelen van de teamcanvas gehaald.
 
 ### Tops - complimenten🫂!
 
+Marco: Als we ik een technische probleem heb help je mij altijd met het oplossing. Je bent super hulpzaak en lief.
+Danique: DE lijding neemje en doe je heel goed, je zorgt ervoor dat alles goed in orde is.
+Nazneen: 
+
 ### Tips - wat kan beter?
+
+Marco: Zeg hoe je voelt tijdens de standups, als je iets niet leuk vindt horen wij dat graag
+Danique: 
+Nazneen: 
 
 ##  Marco samenvatting (Kampvuursessie 🔥)
 
