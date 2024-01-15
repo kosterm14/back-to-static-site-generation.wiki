@@ -12,10 +12,7 @@ Zeker! We hebben veel vaker standups gehad dan in de vorige sprint. Ook vond ik 
 * Nazneen: Je werkt echt super fijn en geordend. Goede updates door de week en heel goed bezig geweest met het hele designen en opnieuw bouwen van de artikelen pagina!!
 * Marwa: Je hebt echt heel goed gecommuniceerd deze weken. Tijdens standups horen we altijd duidelijk wat je aan het doen bent en waar te tegenaan loopt. De kennisclips pagina die je bouwt ziet er ook steeds beter uit!
 
-### Tips - wat kan beter?
-* Marco: 
-* Nazneen: 
-* Marwa: 
+
 
 ## Nazneen samenvatting (Kampvuursessie 🔥)
 
@@ -57,7 +54,7 @@ Marco: Als we ik een technische probleem heb help je mij altijd met het oplossin
 Danique: DE lijding neemje en doe je heel goed, je zorgt ervoor dat alles goed in orde is.
 Nazneen: 
 
-### Tips - wat kan beter?
+
 
 Marco: Zeg hoe je voelt tijdens de standups, als je iets niet leuk vindt horen wij dat graag
 Danique: 
@@ -87,4 +84,3 @@ De homepage en over ons pagina heb ik responsive gemaakt voor zowel mobiel forma
 * Marwa - Goede communicatie, je was altijd duidelijk tijdens stand-ups zodat we goed wisten waar je mee bezig was en tegen aan liep.
 * Nazneen - Harde werker, je gaf in je teamcanvas aan dat je uitstelgedrag als zwakke punt had maar daar zie ik echt niks van terug hoor.
 
-## Conclusie
