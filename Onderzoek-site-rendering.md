@@ -72,6 +72,16 @@ Vandaag hebben we met het team samen gezeten om hier aan te werken. We hebben de
 
 **SSG is de beste optie voor de deployment van de Visual thinking website**
 
-Wij vinden SSG de beste optie voor de deployment van de Visual thinking website.
+Wij vinden SSG de beste optie voor de deployment van de Visual thinking website, want;
 
 De website heeft veel images en videos die erg belangrijk zijn. Hierom werkt SSG goed, want dat heeft een snelle page serve/render tijd. 
+
+SSG heeft een goede SEO, dus dit kan fijn zijn voor Charley, voor als ze een groter bereik wil krijgen.
+
+SSG is goed geschikt voor statische content, want het generate content al vooraf. 
+
+Tegen;
+
+SSG laadt wijzigingen niet snel. Echter is dit niet erg voor de Visual thinking website, want Charley zegt zelf ook dat ze bijna nooit data in Hygraph zal veranderen.
+
+SSG heeft een lange build time. 
