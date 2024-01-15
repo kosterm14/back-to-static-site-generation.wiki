@@ -59,4 +59,11 @@ De FDND website werkt erg snel, werkt in Hygraph en gebruikt ook SSG. Dus hierui
 
 <img width="600" alt="Scherm­afbeelding 2023-12-04 om 15 27 36" src="https://github.com/kosterm14/back-to-static-site-generation/assets/112861261/8e8d4c34-cc41-4d7b-90b6-2704a7571554">
 
+## Argumentatie proces
+`15-01-2024`
+
+Vandaag hebben we met het team samen gezeten om hier aan te werken. We hebben de vier stappen van de opdracht uigevoerd, deels op papier en deels hiere in de wiki. Zie hier;
+
+<img src='https://github.com/kosterm14/back-to-static-site-generation/assets/112856683/34fcc28f-9b5e-4660-964a-7511efe4d2fa' width=60%>
+<img src='https://github.com/kosterm14/back-to-static-site-generation/assets/112856683/d3d7ea1d-0a90-4581-be7b-cc2ea76067f6' width=60%>
 
