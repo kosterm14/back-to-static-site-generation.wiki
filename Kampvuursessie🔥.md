@@ -26,10 +26,10 @@ Het gezamenlijke doel hebben we een deel behaald, de opdrachtgever is tevreden, 
 
 ### Tops - complimenten🫂!
 
-* Marco: Zoals altijd goed geholpen met coderen, je hebt ietjes meer van je laten horen, je mening 
+* **Marco:** Zoals altijd goed geholpen met coderen, je hebt ietjes meer van je laten horen, je mening 
 gegeven. Goed bezig geweest met de homepagina.
 
-* Danique:
+* **Danique:** Fijne samenwerking, laat altijd wat van je horen. Weer goed bezig geweest met het documenteren van de wiki en stand-ups.
 * Marwa:
 
 
