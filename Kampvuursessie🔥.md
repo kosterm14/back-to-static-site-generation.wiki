@@ -29,6 +29,12 @@ Het gezamenlijke doel hebben we een deel behaald, de opdrachtgever is tevreden, 
 
 ### Tops - complimenten🫂!
 
+* Marco: Zoals altijd goed geholpen met coderen, je hebt ietjes meer van je laten horen, je mening 
+gegeven. Goed bezig geweest met de homepagina.
+
+* Danique:
+* Marwa:
+
 ### Tips - wat kan beter?
 
 ## Marwa samenvatting (Kampvuursessie 🔥)
