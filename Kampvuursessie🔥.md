@@ -32,7 +32,7 @@ gegeven. Goed bezig geweest met de homepagina.
 * Danique:
 * Marwa:
 
-### Tips - wat kan beter?
+
 
 ## Marwa samenvatting (Kampvuursessie 🔥)
 
@@ -54,7 +54,7 @@ Marco: Als we ik een technische probleem heb help je mij altijd met het oplossin
 Danique: DE lijding neemje en doe je heel goed, je zorgt ervoor dat alles goed in orde is.
 Nazneen: 
 
-
+Tips - wat kan beter?
 
 Marco: Zeg hoe je voelt tijdens de standups, als je iets niet leuk vindt horen wij dat graag
 Danique: 
