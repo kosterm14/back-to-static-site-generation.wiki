@@ -50,11 +50,11 @@ Het valt onze opdrachtgever steeds meer op dat de website nu als een geheel oogt
 
 ### Tops - complimenten🫂!
 
-Marco: Als we ik een technische probleem heb help je mij altijd met het oplossing. Je bent super hulpzaak en lief.
-Danique: DE lijding neemje en doe je heel goed, je zorgt ervoor dat alles goed in orde is.
-Nazneen: 
+* Marco: je bent altijd super behulpzaam en lief wanneer ik technische problemen heb. Dankzij jou vind ik altijd een oplossing.
+* Danique: je neemt de leiding op een geweldige manier en zorgt ervoor dat alles goed in orde is. 
+* Nazneen: je hebt uitstekende vooruitgang laten zien en je communicatie is heel goed.
 
-Tips - wat kan beter?
+### Tips - wat kan beter🫂!
 
 Marco: Zeg hoe je voelt tijdens de standups, als je iets niet leuk vindt horen wij dat graag
 Danique: 
