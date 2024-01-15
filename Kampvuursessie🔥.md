@@ -56,9 +56,9 @@ Het valt onze opdrachtgever steeds meer op dat de website nu als een geheel oogt
 
 ### Tips - wat kan beter🫂!
 
-Marco: Zeg hoe je voelt tijdens de standups, als je iets niet leuk vindt horen wij dat graag
-Danique: 
-Nazneen: 
+* Marco: Zeg hoe je voelt tijdens de standups, als je iets niet leuk vindt horen wij dat graag
+* Danique: Probeer niet te lang op een opdracht te zitten
+* Nazneen: Probeer niet veel te stressen als iets niet perfect gaat
 
 ##  Marco samenvatting (Kampvuursessie 🔥)
 
