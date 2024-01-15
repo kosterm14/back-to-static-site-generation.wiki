@@ -64,9 +64,8 @@ De FDND website werkt erg snel, werkt in Hygraph en gebruikt ook SSG. Dus hierui
 
 Vandaag hebben we met het team samen gezeten om hier aan te werken. We hebben de vier stappen van de opdracht uigevoerd, deels op papier en deels hiere in de wiki. Zie hier;
 
-<img src='https://github.com/kosterm14/back-to-static-site-generation/assets/112856683/34fcc28f-9b5e-4660-964a-7511efe4d2fa' width=60%>
-
-<img src='https://github.com/kosterm14/back-to-static-site-generation/assets/112856683/d3d7ea1d-0a90-4581-be7b-cc2ea76067f6' width=60%>
+<img src='https://github.com/kosterm14/back-to-static-site-generation/assets/112856683/34fcc28f-9b5e-4660-964a-7511efe4d2fa' width=30%>
+<img src='https://github.com/kosterm14/back-to-static-site-generation/assets/112856683/d3d7ea1d-0a90-4581-be7b-cc2ea76067f6' width=30%>
 
 ### Argumentatie structuur
 
