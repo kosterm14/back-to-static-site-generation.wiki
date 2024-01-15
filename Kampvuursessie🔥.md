@@ -24,6 +24,8 @@ Ondanks dat we het druk hadden met creative coding, hebben we toch iets goed kun
 ### Wat kan de volgende keer beter als team, Wat ging er minder goed?
 Nog beter het project board maken, onze taken waren te groot. Iedereen was bezig met zijn eigen pagina, de volgende sprint focuste zich op de hele website in plaats van je eigen pagina. Verder ging het goed voor mij gevoel.
 ### Doelen behaald die in het team canvas staan?
+Het gezamenlijke doel hebben we een deel behaald, de opdrachtgever is tevreden, ze ziet dat de website een geheel aan het worden is. Mijn persoonlijk doel heb ik niet gehaald, de volgende sprint ga ik aan de slag met responsive en hygraph.
+
 
 ### Tops - complimenten🫂!
 
