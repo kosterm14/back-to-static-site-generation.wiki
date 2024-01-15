@@ -30,7 +30,7 @@ Het gezamenlijke doel hebben we een deel behaald, de opdrachtgever is tevreden, 
 gegeven. Goed bezig geweest met de homepagina.
 
 * **Danique:** Fijne samenwerking, laat altijd wat van je horen. Weer goed bezig geweest met het documenteren van de wiki en stand-ups.
-* **Marwa:** Fijne communicatie, je hebt meer van je laten horen vooral tijdens de stand-ups. Ook goed dat je de wiki heb bijgehouden. De kennisclips pagina begint steeds goed uit te zien!
+* **Marwa:** Fijne communicatie, je hebt meer van je laten horen vooral tijdens de stand-ups. Ook goed dat je de wiki heb bijgehouden. De kennisclips pagina begint steeds beter (goed) uit te zien!
 
 
 
