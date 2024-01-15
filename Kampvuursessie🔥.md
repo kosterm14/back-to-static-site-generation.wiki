@@ -77,3 +77,5 @@ De homepage en over ons pagina heb ik responsive gemaakt voor zowel mobiel forma
 * Danique - Heel fijn om samen mee te werken, dat helpt goed voor teamsfeer.
 * Marwa - Goede communicatie, je was altijd duidelijk tijdens stand-ups zodat we goed wisten waar je mee bezig was en tegen aan liep.
 * Nazneen - Harde werker, je gaf in je teamcanvas aan dat je uitstelgedrag als zwakke punt had maar daar zie ik echt niks van terug hoor.
+
+## Conclusie
