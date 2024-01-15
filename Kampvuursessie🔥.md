@@ -20,6 +20,7 @@ Zeker! We hebben veel vaker standups gehad dan in de vorige sprint. Ook vond ik 
 ## Nazneen samenvatting (Kampvuursessie 🔥)
 
 ### Hoe ging de samenwerking? Wat ging goed?
+Ondanks dat we het druk hadden met creative coding, hebben we toch iets goed kunnen laten zien aan de opdrachtgever. Het communiceren ging goed, we hebben deze keer vaker stand-ups gehouden, die heeft geholpen om een overzicht te krijgen hoe ver iedereen is en hoe het met iedereen gaat.
 ### Wat kan de volgende keer beter als team, Wat ging er minder goed?
 ### Doelen behaald die in het team canvas staan?
 
