@@ -117,7 +117,7 @@ Ik heb een beetje stress. Want ik probeer veel met resonsive, maar niet alles lu
 
 `2. Wat wil je deze week bereiken (aan werken)?`
 
-Ik ga met Marco van taken wisselen. Ik ga aan de detailpagina van tekenmethodes zitten en heel veel aan de huisstijl zitten. Verder gaat hij alles responsive maken.
+Ik ga met Marco van taken wisselen. Ik ga aan de detailpagina van tekenmethodes en de tekenruimte van Tobias zitten en heel veel aan de huisstijl doen. Verder gaat Marco de homepage responsive maken.
 
 `3. Waar loop je tegen aan?`
 
